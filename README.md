@@ -14,3 +14,7 @@ Quantitative Researcher & Machine Learning Engineer focused on **Financial Engin
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ![](https://komarev.com/ghpvc/?Lyhour-Hok&color=blue&style=flat-square&label=PROFILE+VIEWS)
+
+<p align="center">
+  <img src="naruto.gif" alt="pixel art" width="300" />
+</p>
