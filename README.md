@@ -16,5 +16,5 @@ Quantitative Researcher & Machine Learning Engineer focused on **Financial Engin
 ![](https://komarev.com/ghpvc/?Lyhour-Hok&color=blue&style=flat-square&label=PROFILE+VIEWS)
 
 <p align="center">
-  <img src="naruto.gif" alt="pixel art" width="300" />
+  <img src="gifnaruto-ezgif.com-video-to-gif-converter.gif" alt="pixel art" width="100%" />
 </p>
