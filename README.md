@@ -3,46 +3,44 @@
 # Lyhour Hok
 
 **Quantitative Researcher & Machine Learning Engineer**  
-*Financial Engineering • Statistical & Stochastic Modeling • Python Data Systems*
+*Financial Engineering • Statistical Modeling • Data & ML Systems*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Lyhour--Hok-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Lyhour-Hok)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-lyhour--hok-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/lyhour-hok)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/lyhour-hok)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Lyhour-Hok)
 ![Profile Views](https://komarev.com/ghpvc/?username=Lyhour-Hok&color=0e75b6&style=flat-square&label=VIEWS)
 
 </div>
 
 ---
 
-### Research & Engineering Focus
-- **Quantitative Finance & Risk:** Derivatives pricing (Black–Scholes, Merton Jump–Diffusion), portfolio optimization (HRP, Markowitz, Minimum Variance), and Extreme Value Theory (EVT) tail-risk modeling.
-- **Statistical & Graph ML:** Time-series econometrics (ARMA/IMA), probabilistic graphical models, and topological graph anomaly detection (Node2Vec, Edge2Vec).
-- **Reproducible Pipelines & Vision-Language AI:** Automated cloud ETL orchestration and multimodal consensus reranking systems.
+### About
+- 🎓 Final-year **Financial Engineering** undergraduate at the *Institute of Technology of Cambodia* (Dept. of Applied Mathematics and Statistics).
+- 📈 Focused on **quantitative risk modeling**, **graph-based anomaly detection**, **stochastic time-series analysis**, and **automated ETL pipelines**.
+- 🛠️ Experienced taking models from experimental **Jupyter/Colab** notebooks to containerized **Docker / Streamlit** deployments.
 
 ---
 
-### Mathematical & Technical Stack
+### Technical Stack
 
-| Domain | Core Competencies & Tools |
+| Domain | Tools & Frameworks |
 | :--- | :--- |
-| **Mathematics & Quant** | ![Financial Math](https://img.shields.io/badge/Financial_Mathematics-1E293B?style=flat-square) ![Statistics](https://img.shields.io/badge/Statistics-1E293B?style=flat-square) ![Probability](https://img.shields.io/badge/Probability_Theory-1E293B?style=flat-square) ![Stochastic Processes](https://img.shields.io/badge/Stochastic_Modeling-1E293B?style=flat-square) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Research & Compute** | ![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black) |
-| **Quant & Scientific** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black) ![Statsmodels](https://img.shields.io/badge/Statsmodels-3F51B5?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
-| **Machine Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NetworkX](https://img.shields.io/badge/NetworkX-2C3E50?style=flat-square) |
-| **Data & Backend** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
+| **Languages & Query** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Quant & Scientific** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) |
+| **Machine Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| **Research & Compute** | ![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **Data & Backend** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
 
 ---
 
-### Selected Quantitative & ML Research
+### Selected Research & Engineering Projects
 
-| Project | Methodology & Key Results | Stack |
+| Project | Summary | Stack |
 | :--- | :--- | :--- |
-| **Option Pricing: Black–Scholes vs. Merton Jump–Diffusion** | Benchmarked analytical pricing formulas against 1,000,000-path Monte Carlo simulations across 20 large-cap U.S. equities to capture fat-tailed jump risk. | `Python`, `NumPy`, `SciPy`, `Jupyter` |
-| **Portfolio Tail-Risk & EVT Stress Testing** | Evaluated Equal Weight, Markowitz, Hierarchical Risk Parity (HRP), and Minimum Variance portfolios using Extreme Value Theory VaR and CVaR under crisis shocks. | `Python`, `Pandas`, `Statsmodels` |
-| **Graph-Based Credit Card Fraud Detection** | Compared bipartite vs. tripartite transaction graph topologies using Node2Vec/Edge2Vec embeddings and Random Forest classification on balanced fraud subsamples. | `NetworkX`, `scikit-learn`, `Colab` |
-| **Multimodal VLM Captioning & CLIP Reranking** | Fine-tuned `BLIP` on Flickr8k and built a three-way consensus evaluation pipeline ranked via `CLIP-Score` with an interactive Streamlit interface. | `PyTorch`, `Transformers`, `Colab` |
-| **Automated Cloud Weather & Scholarship ETL** | Engineered distributed scraping and ingestion pipelines orchestrated with Airflow and PySpark into Aiven Cloud MySQL. | `Airflow`, `PySpark`, `MySQL` |
+| **[Graph-Based Credit Card Fraud Detection](https://github.com/Lyhour-Hok)** | Comparative topology analysis (bipartite vs. tripartite graphs) using Node2Vec/Edge2Vec embeddings and Random Forest classification. | `Python`, `NetworkX`, `scikit-learn`, `Jupyter` |
+| **[Portfolio Risk & EVT Stress-Testing](https://github.com/Lyhour-Hok)** | Tail-risk evaluation (VaR & CVaR via Extreme Value Theory) comparing Markowitz, HRP, and Merton portfolios under crisis shocks. | `Python`, `SciPy`, `Pandas`, `Colab` |
+| **[BLIP Caption Studio (VLM Reranking)](https://github.com/Lyhour-Hok)** | Three-way image captioning pipeline combining fine-tuned BLIP, baseline BLIP, and CLIP-Score consensus reranking. | `PyTorch`, `Transformers`, `Colab`, `Streamlit` |
+| **[Automated Weather & Data ETL Pipelines](https://github.com/Lyhour-Hok)** | Scheduled ingestion pipelines orchestrated with Apache Airflow and Spark, persisting to cloud MySQL databases. | `Airflow`, `PySpark`, `MySQL`, `Docker` |
 
 ---
 
